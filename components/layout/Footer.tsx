@@ -12,7 +12,7 @@ export default function Footer() {
                     <Button
                         isExternal={true}
                         variant="outline"
-                        href="https://wa.me/085748102065"
+                        href="https://wa.me/6285748102065"
                         className=" text-black px-4 py-2 rounded-full hover:bg-gray-600 transition duration-300"
                     >
                         Whatsapp

@@ -38,7 +38,7 @@ export default function Navbar() {
             <Button
               isExternal={true}
               variant="outline"
-              href="https://wa.me/085748102065"
+              href="https://wa.me/6285748102065"
               className = "rounded-xl"
             >
               Contact Me
@@ -95,6 +95,16 @@ export default function Navbar() {
                 {link.name}
               </Link>
             ))}
+          </div>
+          <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+            <Button
+              isExternal={true}
+              variant="outline"
+              href="https://wa.me/6285748102065"
+              className = "rounded-xl"
+            >
+              Contact Me
+            </Button>
           </div>
         </div>
       )}

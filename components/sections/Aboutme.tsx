@@ -45,14 +45,7 @@ export default function Aboutme() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {/* <SocialIcon name="linkedin" className="text-3xl text-black" />
-              </a>
-              <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-              > */}
-                <SocialIcon name="instagram" className="text-3xl text-black" />
+                <SocialIcon name="linkedin" className="text-3xl text-black" />
               </a>
             </div>
           </div>
