@@ -1,0 +1,91 @@
+{
+  "personal": {
+    "name": "Nama Kamu",
+    "logoName": "My Profile",
+    "role": "Web Programmer",
+    "cvUrl": "/Muhammad_Fadhil_Nurhuda-resume.pdf",
+    "profileImagePath": "/profile.PNG",
+    "description": "I am Muhammad Fadhil Nurhuda, a passionate full stack programmer with a strong interest in both backend and frontend development. Experienced in Laravel (PHP), Node.js (Express) and writing clean, modular, and testable code. In data management, I am skilled at designing relational schemas and optimizing queries in MySQL and PostgreSQL, along with maintaining rigorous API documentation and well-organized Git workflows. I have handson industry experience as a fullstack web programmer, including roles at Connec Creative, GS Technology, and WisdomPos."
+  },
+  "navLinks": [
+    { "name": "Github", "path": "https://github.com/MuhammadFadhil1024" }
+  ],
+  "socials": [
+    { "name": "GitHub", "url": "https://github.com", "icon": "github" },
+    { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "linkedin" },
+    { "name": "Instagram", "url": "https://instagram.com", "icon": "instagram" }
+  ],
+  "projectCategories": ["Work Experience", "Last Project", "Education"],
+  "projects": [
+    {
+      "title": "Online Store Using Laravel",
+      "category": "Last Project",
+      "image": "/laravel-online-store.webp",
+      "link": "https://github.com/MuhammadFadhil1024/EcommerceLaravel"
+    },
+    {
+      "title": "Transfer Akademi",
+      "category": "Last Project",
+      "image": "/transfer-akademi.webp",
+      "link": "https://www.transferakademi.id/"
+    },
+    {
+      "title": "Decission Support System Using Simple Additive Weighting Method",
+      "category": "Last Project",
+      "image": "/dss.webp",
+      "link": "https://www.transferakademi.id/"
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Web Programmer",
+      "company": "Wisdompos",
+      "period": "Aug 2024 - Now",
+      "description": "Experienced software developer specializing in end-to-end project execution, from developing high-impact features and maintaining legacy systems to resolving critical bug reports. Successfully led a seamless codebase migration from Phalcon to Laravel while implementing a fresh Figma UI design, ensuring bug-free functionality and optimal user experience across multiple active projects"
+    },
+    {
+      "role": "Web Programmer ( Project Based )",
+      "company": "Gs Technology",
+      "period": "Feb 2024 - Jun 2024",
+      "description": "Collaborated closely with clients and cross-functional teams to translate predefined business requirements into scalable web applications utilizing clean MVC (Model-View-Controller) architectural patterns. Specialized in developing dynamic, highly responsive admin dashboards by leveraging the Laravel Livewire ecosystem, ensuring efficient feature delivery, structured code maintainability, and a seamless user interface."
+    },
+    {
+      "role": "Web Developer",
+      "company": "Connect Creative",
+      "period": "Jan 2024 - May 2024",
+      "description": "collaborating closely with UI/UX design teams to implement responsive, pixel-perfect website interfaces on both Shopify and WordPress platforms. Demonstrated expertise in full-cycle CMS management through the development of custom functions to extend WordPress capabilities and the creation of engaging, SEO-friendly blog content to enhance digital presence and user engagement."
+    },
+    {
+      "role": "Web Programmer ( Internship )",
+      "company": "PT. Otak Kanan",
+      "period": "Sep 2022 - Jan 2023",
+      "description" : "Contributed as a Web Development Intern to the SIGARDA Learning Management System (LMS) project by implementing team-aligned features using structured MVC architecture. Successfully integrated Laravel Breeze for secure authentication and Cloudinary for reliable cloud-based image storage."
+    }
+  ],
+  "educations": [
+    {
+      "degree": "D4 -  Informatics Engineering",
+      "institution": "Diploma IV State Polytechnic of Jember",
+      "period": "Sep 2019 - Sep 2023"
+    },
+    {
+      "degree": "Senior High School",
+      "institution": "SMAN Mojoagung",
+      "period": "2016 - 2019"
+    }
+  ], 
+  "techStack": [
+    { "name": "HTML5", "icon": "html" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Bootstrap", "icon": "bootstrap" },
+    { "name": "Tailwind CSS", "icon": "tailwind" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Node.js", "icon": "nodejs" },
+    { "name": "jQuery", "icon": "jquery" },    
+    { "name": "Express", "icon": "express" },    
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Git & GitHub", "icon": "git" }
+  ]
+}
