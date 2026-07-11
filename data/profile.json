@@ -4,7 +4,7 @@
     "logoName": "My Profile",
     "role": "Web Programmer",
     "cvUrl": "/Muhammad_Fadhil_Nurhuda-resume.pdf",
-    "profileImagePath": "/profile.PNG",
+    "profileImagePath": "/profile.png",
     "description": "I am Muhammad Fadhil Nurhuda, a passionate full stack programmer with a strong interest in both backend and frontend development. Experienced in Laravel (PHP), Node.js (Express) and writing clean, modular, and testable code. In data management, I am skilled at designing relational schemas and optimizing queries in MySQL and PostgreSQL, along with maintaining rigorous API documentation and well-organized Git workflows. I have handson industry experience as a fullstack web programmer, including roles at Connec Creative, GS Technology, and WisdomPos."
   },
   "navLinks": [
