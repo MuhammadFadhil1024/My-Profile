@@ -45,14 +45,9 @@ export default function Portofolio() {
         {/* KONTEN TAB 1: LAST PROJECT (Tampilkan Grid Gambar) */}
         {/* ========================================================= */}
         {activeTab === "Last Project" && (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 animate-fadeIn">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 items-start">
             {filteredProjects.map((project, index) => (
-              <Card
-                key={index}
-                title={project.title}
-                image={project.image}
-                link={project.link}
-              />
+              <Card key={index} project={project} />
             ))}
             {filteredProjects.length === 0 && (
               <p className="col-span-2 text-center text-gray-400 py-12">

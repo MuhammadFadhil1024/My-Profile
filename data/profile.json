@@ -20,20 +20,96 @@
     {
       "title": "Online Store Using Laravel",
       "category": "Last Project",
+      "year": "2026",
+      "shortDesc": "A modern Laravel e-commerce platform with Xendit payment integration and Raja Ongkir shipping calculations.",
+      "techStack": [
+        "Laravel",
+        "Livewire 3",
+        "MySql",
+        "Tailwind CSS",
+        "Flux Ui"
+      ],
+      "responsibilities": [
+        "Payment Gateway Integration (Xendit): Supports automated digital payments using Payment Sessions/Payment Links and a real-time notification system based on Webhooks.",
+        "Email Notification System (Resend): High-precision automated email delivery for order status updates (invoices) using an event-driven listener. (On Progress Development)",
+        "Integration with Raja Ongkir: for address management and shipping cost calculations.",
+        "Strictly enforce the separation of business logic into dedicated Action Classes (Single Responsibility Principle) to facilitate testing and code maintenance.",
+        "Building a dynamic user interface without page reloads, and optimizing reactive tables.",
+        "Handling asynchronous background processes for payment callbacks"
+      ],
       "image": "/laravel-online-store.webp",
-      "link": "https://github.com/MuhammadFadhil1024/EcommerceLaravel"
+      "githubUrl": "https://github.com/MuhammadFadhil1024/EcommerceLaravel"
+    },
+    {
+      "title": "Espresso Car Wash",
+      "category": "Last Project",
+      "year": "2025",
+      "shortDesc": "An automated car wash booking platform with integrated queue management and service selection",
+      "techStack": ["Laravel", "Jquery", "MySql", "Bootsrap"],
+      "responsibilities": [
+        "Built a comprehensive and dynamic front-end layout for a corporate portal, implementing responsive web design principles to deliver a seamless, visually appealing user experience across desktop and mobile devices.",
+        "Spearheaded the end-to-end codebase migration from Phalcon Framework to Laravel Framework, modernizing core system architecture while ensuring zero-bug feature continuity and significantly improving long-term maintainability"
+      ],
+      "image": "/espresso.webp",
+      "liveUrl": "https://espressocarwash.co.nz/"
+    },
+    {
+      "title": "YB Sekuritas",
+      "category": "Last Project",
+      "year": "2025",
+      "shortDesc": "A modern corporate portal presenting company identity, core values, and professional services across all devices.",
+      "techStack": ["Laravel", "Jquery", "MySql", "Bootsrap", "API"],
+      "responsibilities": [
+        "Accurately translated high-fidelity Figma designs into responsive, pixel-perfect user interfaces.",
+        "Developed front-end user interfaces for key administration features within the back-office system to support internal operational workflows.",
+        "Developed a user-friendly client portal interface for presenting investment instruments and asset data, including stocks, funds, and bonds"
+      ],
+      "image": "/yb.webp",
+      "liveUrl": "https://www.yb.co.id/"
+    },
+    {
+      "title": "Portal Payflo",
+      "category": "Last Project",
+      "year": "2025",
+      "shortDesc": "Developed a comprehensive web-based back-office platform designed to configure, manage, and support a POS application ecosystem.",
+      "techStack": ["Laravel", "Jquery", "MySql", "Bootsrap"],
+      "responsibilities": [
+        "Accurately translated high-fidelity Figma designs into responsive, pixel-perfect user interfaces.",
+        "Create configuration features to support the POS application setup.",
+        "Built centralized reporting tools generating real-time insights on daily cash closing, cash movement analysis, and employee attendance history.",
+        "Developed dynamic inventory control features such as stock opname (reconciliation), stock movement history, and automated low-stock alerts to optimize supply chain efficiency and prevent stockouts.",
+        "Developed custom diagnostic and operational modules for internal support teams, significantly improving response times and facilitating rapid root-cause analysis for reported client issues."
+      ],
+      "image": "/payflo.webp",
+      "liveUrl": "https://portal.payflo.com.au/"
     },
     {
       "title": "Transfer Akademi",
       "category": "Last Project",
+      "year": "2024",
+      "shortDesc": "A comprehensive web-based platform designed to promote and streamline the enrollment process for English language courses",
+      "techStack": ["Laravel", "Livewire", "MySql", "Bootsrap"],
+      "responsibilities": [
+        "Implement the concept of MVC (Model View Controller) architecture.",
+        "Implementing the Laravel Livewire ecosystem to build an admin dashboard.",
+        "Successfully implemented high-quality Figma UI/UX designs into responsive user interfaces and ensured an intuitive user experience across all devices and screen sizes."
+      ],
       "image": "/transfer-akademi.webp",
-      "link": "https://www.transferakademi.id/"
+      "liveUrl": "https://www.transferakademi.id/"
     },
     {
-      "title": "Decission Support System Using Simple Additive Weighting Method",
+      "title": "Web-based student assessment",
       "category": "Last Project",
+      "year": "2023",
+      "techStack": ["Laravel", "Livewire", "MySql", "Bootsrap"],
+      "shortDesc": "A web-based platform designed for student assessment using the simple additive weighting method.",
+      "responsibilities": [
+        "Implement the concept of MVC (Model View Controller) architecture.",
+        "Analyzed and defined standardized assessment procedures utilizing the Simple Additive Weighting (SAW) method to translate complex criteria evaluation into structured algorithmic logic",
+        "Implemented the Simple Additive Weighting (SAW) calculation logic into the core web-based, transforming raw criteria data into structured, accurate assessment and ranking results."
+      ],
       "image": "/dss.webp",
-      "link": "https://www.transferakademi.id/"
+      "githubUrl": "https://github.com/MuhammadFadhil1024/DecissionSupportSystem"
     }
   ],
   "experiences": [
@@ -59,7 +135,7 @@
       "role": "Web Programmer ( Internship )",
       "company": "PT. Otak Kanan",
       "period": "Sep 2022 - Jan 2023",
-      "description" : "Contributed as a Web Development Intern to the SIGARDA Learning Management System (LMS) project by implementing team-aligned features using structured MVC architecture. Successfully integrated Laravel Breeze for secure authentication and Cloudinary for reliable cloud-based image storage."
+      "description": "Contributed as a Web Development Intern to the SIGARDA Learning Management System (LMS) project by implementing team-aligned features using structured MVC architecture. Successfully integrated Laravel Breeze for secure authentication and Cloudinary for reliable cloud-based image storage."
     }
   ],
   "educations": [
@@ -75,7 +151,7 @@
       "period": "2016 - 2019",
       "description": ""
     }
-  ], 
+  ],
   "techStack": [
     { "name": "HTML5", "icon": "html" },
     { "name": "CSS3", "icon": "css" },
@@ -84,8 +160,8 @@
     { "name": "JavaScript", "icon": "javascript" },
     { "name": "PHP", "icon": "php" },
     { "name": "Node.js", "icon": "nodejs" },
-    { "name": "jQuery", "icon": "jquery" },    
-    { "name": "Express", "icon": "express" },    
+    { "name": "jQuery", "icon": "jquery" },
+    { "name": "Express", "icon": "express" },
     { "name": "Laravel", "icon": "laravel" },
     { "name": "MySQL", "icon": "mysql" },
     { "name": "Git & GitHub", "icon": "git" }
